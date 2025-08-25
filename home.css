@@ -1,0 +1,119 @@
+/* Global Styles */
+body {
+  font-family: 'Poppins', sans-serif;
+  margin: 0;
+  background-color: #e7cc9a;
+  color: #333;
+  line-height: 1.6;
+}
+
+a {
+  text-decoration: none;
+  color: #e7cc9a;
+}
+
+nav {
+  background-color: #571b1b;
+  padding: 15px;
+  color: #fff;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+nav ul {
+  display: flex;
+  gap: 15px;
+}
+
+nav ul li {
+  list-style: none;
+}
+
+nav ul li a {
+  color: #fff;
+  font-size: 16px;
+  padding: 5px;
+}
+
+nav .logo {
+  font-size: 20px;
+  font-weight: bold;
+}
+
+/* Hero Section */
+.hero {
+  background-color: #f9f9ff;
+  text-align: center;
+  padding: 50px;
+}
+
+.hero h1 {
+  font-size: 36px;
+  color: #333;
+}
+
+.hero p {
+  font-size: 18px;
+  color: #666;
+  margin-top: 10px;
+}
+
+.cta {
+  display: inline-block;
+  margin-top: 20px;
+  background-color: #6c5ce7;
+  padding: 15px 30px;
+  border-radius: 5px;
+  font-size: 18px;
+  color: white;
+  transition: background-color 0.3s ease;
+}
+
+.cta:hover {
+  background-color: #5a4ac7;
+}
+
+/* Cards Section */
+.cards-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+  padding: 40px;
+  background-color: #fff;
+}
+
+.card {
+  background: #e7cc9a;
+  border: 2px solid #dcdce4;
+  border-radius: 16px;
+  padding: 20px;
+  width: 300px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.card h3 {
+  font-size: 20px;
+  margin-bottom: 10px;
+}
+
+.card p {
+  font-size: 16px;
+  color: #555;
+  line-height: 1.5;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  background-color: #571b1b;
+  color: white;
+  padding: 20px;
+  font-size: 14px;
+}

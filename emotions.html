@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>What Are Emotions?</title>
+  <link rel="stylesheet" href="emotions.css" />
+</head>
+<body>
+  <nav>
+    <ul>
+      <li><a href="home.html">Home</a></li>
+      <li><a href="solution.html">solutions for bad feelings</a></li>
+      <li><a href="science.html">science</a></li>
+      <li><a href="quiz.html">quiz</a></li>
+      <li><a href="contact.html">contact us</a></li>
+    </ul>
+  </nav>
+
+  <header class="page-title">
+    <h1>What Are Emotions?</h1>
+  </header>
+
+  <section class="emotion-section">
+    <div class="circles">
+      <div class="circle" data-emotion="Joy">😊</div>
+      <div class="circle" data-emotion="Sadness">😢</div>
+      <div class="circle" data-emotion="Anger">😡</div>
+      <div class="circle" data-emotion="Fear">😱</div>
+      <div class="circle" data-emotion="Love">😍</div>
+    </div>
+
+    <div class="emotion-content">
+      <h2 id="emotion-title">Click a feeling</h2>
+      <p id="emotion-description">Choose an emotion from the left to see the explanation.</p>
+      <button id="finish-btn" style="display: none;">Finish</button>
+    </div>
+  </section>
+
+ <div class="feeling-section">
+  <h3>How do you feel?</h3>
+  <select id="feeling-select">
+    <option value="">-- Choose a feeling --</option>
+    <option value="happy">😊 Happy</option>
+    <option value="sad">😢 Sad</option>
+    <option value="angry">😡 Angry</option>
+    <option value="scared">😱 Scared</option>
+    <option value="calm">😌 Calm</option>
+  </select>
+  <br><br>
+  <button onclick="handleFeeling()">Submit</button>
+  <p id="feeling-result"></p>
+</div>
+
+  <script src="emotions.js"></script>
+</body>
+</html>
